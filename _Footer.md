@@ -1,5 +1,3 @@
----
-
 ## 📝 **Contributors**
 This project is maintained by Microteam, with contributions from:
 - [Emma Veronelli](https://github.com/minestrinad)
